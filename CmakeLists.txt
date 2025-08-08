@@ -1,0 +1,30 @@
+cmake_minimum_required(VERSION 3.20.0)
+
+project(MyProject)
+
+set(CMAKE_C_STANDARD 11)
+
+include_directories(${PROJECT_SOURCE_DIR}/include)
+set(EXECUTABLE_OUTPUT_PATH ${PROJECT_SOURCE_DIR}/bin)
+
+aux_source_directory(${PROJECT_SOURCE_DIR}/src SRC_LIST)
+# 可执行程序2：其他用途
+
+add_executable(test_4
+    src/4.c
+)
+
+# 可执行程序1：测试 vector3f
+add_executable(test_vector
+    src/5.c
+    src/vector3f.c
+)
+
+# 可执行程序2：其他用途
+add_executable(test_w
+    src/6.c
+)
+
+add_executable(test_7
+    src/7.c
+)

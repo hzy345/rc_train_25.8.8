@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/28130/Desktop/rc_train/8.8/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe  @CMakeFiles/test_4.dir/includes_C.rsp -g -std=gnu11 -o CMakeFiles\\test_4.dir\\src\\4.c.obj -c C:\\Users\\28130\\Desktop\\rc_train\\8.8\\src\\4.c",
+  "file": "C:/Users/28130/Desktop/rc_train/8.8/src/4.c",
+  "output": "CMakeFiles/test_4.dir/src/4.c.obj"
+},
+{
+  "directory": "C:/Users/28130/Desktop/rc_train/8.8/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe  @CMakeFiles/test_vector.dir/includes_C.rsp -g -std=gnu11 -o CMakeFiles\\test_vector.dir\\src\\5.c.obj -c C:\\Users\\28130\\Desktop\\rc_train\\8.8\\src\\5.c",
+  "file": "C:/Users/28130/Desktop/rc_train/8.8/src/5.c",
+  "output": "CMakeFiles/test_vector.dir/src/5.c.obj"
+},
+{
+  "directory": "C:/Users/28130/Desktop/rc_train/8.8/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe  @CMakeFiles/test_vector.dir/includes_C.rsp -g -std=gnu11 -o CMakeFiles\\test_vector.dir\\src\\vector3f.c.obj -c C:\\Users\\28130\\Desktop\\rc_train\\8.8\\src\\vector3f.c",
+  "file": "C:/Users/28130/Desktop/rc_train/8.8/src/vector3f.c",
+  "output": "CMakeFiles/test_vector.dir/src/vector3f.c.obj"
+},
+{
+  "directory": "C:/Users/28130/Desktop/rc_train/8.8/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe  @CMakeFiles/test_w.dir/includes_C.rsp -g -std=gnu11 -o CMakeFiles\\test_w.dir\\src\\6.c.obj -c C:\\Users\\28130\\Desktop\\rc_train\\8.8\\src\\6.c",
+  "file": "C:/Users/28130/Desktop/rc_train/8.8/src/6.c",
+  "output": "CMakeFiles/test_w.dir/src/6.c.obj"
+},
+{
+  "directory": "C:/Users/28130/Desktop/rc_train/8.8/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe  @CMakeFiles/test_7.dir/includes_C.rsp -g -std=gnu11 -o CMakeFiles\\test_7.dir\\src\\7.c.obj -c C:\\Users\\28130\\Desktop\\rc_train\\8.8\\src\\7.c",
+  "file": "C:/Users/28130/Desktop/rc_train/8.8/src/7.c",
+  "output": "CMakeFiles/test_7.dir/src/7.c.obj"
+}
+]
